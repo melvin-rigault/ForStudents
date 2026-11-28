@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=M+PLUS+U:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<html>
+    <body>
+        <header>
+            <title>ForStudents-maths</title>
+            <h1 id="title">ForStudents Maths</h1>
+
+        </header>
+        <div id="mainPage">
+            <h1 id="mainTitle">Choisi ton sujet</h1>
+            <div id="quizSubjectDiv">
+                <button class="subjectButton" id="*button">Multiplication</button>
+                <button class="subjectButton">Soustraction</button>
+                <button class="subjectButton">Addition</button>
+                <button class="subjectButton">Division</button>
+            </div>
+        </div>
+        <div id="quizDiv">
+            <dialog id="questionQuizNumberPopup">
+                <h2>Question Number</h2><br>
+                <div class="display : flex;">
+                    <input type="number" min="1" value="5" id="questionQuizNumberInput">
+                    <button id="questionQuizNumberCheckButton">Valid</button>
+                </div>
+
+            </dialog>
+            <section id="multiplicationSection">
+                <div class="quizCardDiv">
+                    <progress id="questionNumberProgress" value="4" max="5"></progress>
+                    <div class="quizContainDiv">
+                        <h1 class="question" , id="questionLabel">Question</h1>
+                        <div>
+                            <input type="number" class="multiplicationInput" id="responseInput">
+                            <button id="checkButton">Valid</button>
+                        </div>
+                    </div>
+                </div>
+                
+                
+            </section>
+        </div>
+    </body>
+    <script src="script.js"></script>
+</html>
