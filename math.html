@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<head>
+    <title>ForStudents-maths</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=M+PLUS+U:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<html>
+    <body>
+        <header>
+            
+            <h1 id="title">ForStudents Maths</h1>
+
+        </header>
+        <div id="mainPage">
+            <h1 id="mainTitle">Choisi ton sujet</h1>
+            <div id="quizSubjectDiv">
+                <h2>Quiz</h2>
+                <button class="subjectButton" id="*button">Multiplication</button>
+                <button class="subjectButton" id="-button">Soustraction</button>
+                <button class="subjectButton" id="+button">Addition</button>
+                <button class="subjectButton" id="/button">Division</button>
+               
+            </div>
+        </div>
+        <div id="quizDiv">
+            <dialog id="questionQuizNumberPopup">
+                <div style="display : flex ; justify-content: flex-end;">
+                    <button id="closeButtonSettingQuizPopup">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="black"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg>
+                    </button>
+                </div>
+                <div  class="popUpSettingQuizDiv">
+                    <h2>Start a quiz</h2>
+                    <span>Nombre de question :</span>
+                    <input type="number" min="1" value="5" id="questionQuizNumberInput">  
+                    <span>Nombre de terme/facteur</span>
+                    <input type="number" id="quizNumberFactorInput" placeholder="Nombre de facteur" min="2" max="8">
+                    <div id="negatifResultDiv" >
+                        <input type="checkbox" id="NegativeResultCheckbox">
+                        <span>Resultat Negatif</span>
+                    </div>
+                    <span>Nombre minimum et maximum</span>
+                    <input type="number" id="quizMinimumNumber" placeholder="Minimum Number">
+                    <input type="number" id="quizMaximumNumber" placeholder="Maximum Number">
+                    <button id="questionQuizNumberCheckButton">Valid</button>
+                </div>
+            </dialog>
+            <section id="quizSection">
+                <div class="quizCardDiv">
+                    <progress id="questionNumberProgress" value="4" max="5"></progress>
+                    <div class="quizContainDiv">
+                        <h1 class="question" , id="questionLabel">Question</h1>
+                        <div style="display : flex; align-items: center; justify-content: center; gap : 20px ;">
+                            <input type="number" class="responseQuizInput" id="responseInput">
+                            <button id="checkButton">Valid</button>
+                        </div>
+                    </div>
+                </div>
+                
+                
+            </section>
+            <section id="quizResult">
+                <div class="quizResultCard">
+                    <h2>Resultat</h2>
+                    <div class="quizResultMainInformationDiv">
+                        <div class="quizresultNumberQuestionDiv">
+                            <span class="quizResultTitleMainInformation">Question</span>
+                            <span class="quizResultSpan" id="quizResultQuestionNumberSpan">0</span>
+                        </div>
+                        <div class="quizresultNumberErrorDiv">
+                            <span class="quizResultTitleMainInformation">Erreur</span>
+                            <span class="quizResultSpan" id="quizResultErrorNumberSpan">0</span>
+                        </div>
+                    </div>
+                    <div id="quizResultQuestionHistoryList"><h2 class="quizResultHistoryTitle">Question</h2></div>
+                    <div class="finishButtonQuizResult">
+                        <button id="quizReplayButton">Rejouer</button>
+                        <button id="quizFinishHome">Acceuil</button>
+                    </div>
+                </div>
+            </section>
+        </body>
+    
+    <script src="script.js"></script>
+    <script src="quiz.js"></script>
+</html>
